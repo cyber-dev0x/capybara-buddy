@@ -1,0 +1,132 @@
+:root {
+  color-scheme: dark;
+  color: #e8eef2;
+  background: #0e1724;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, rgba(70, 128, 255, 0.16), transparent 28%),
+    radial-gradient(circle at 30% 20%, rgba(84, 211, 255, 0.12), transparent 24%),
+    #08101d;
+}
+
+.app-shell {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 32px 16px 48px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: clamp(2rem, 3vw, 3rem);
+  letter-spacing: -0.04em;
+}
+
+header p {
+  margin: 12px auto 0;
+  max-width: 700px;
+  color: #a0b0c8;
+}
+
+.chat-window {
+  min-height: 420px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 28px;
+  padding: 24px;
+  overflow-y: auto;
+  display: grid;
+  gap: 16px;
+}
+
+.empty-state {
+  color: #6f7d96;
+}
+
+.message {
+  display: grid;
+  gap: 10px;
+  padding: 18px;
+  border-radius: 20px;
+  max-width: 82%;
+}
+
+.message.user {
+  background: rgba(81, 96, 163, 0.18);
+  justify-self: end;
+}
+
+.message.assistant {
+  background: rgba(39, 50, 84, 0.8);
+  justify-self: start;
+}
+
+.message-role {
+  font-size: 0.8rem;
+  color: #8aa4d1;
+}
+
+.message-text {
+  white-space: pre-wrap;
+  line-height: 1.7;
+}
+
+.composer {
+  margin-top: 26px;
+  display: grid;
+  gap: 14px;
+}
+
+textarea {
+  width: 100%;
+  min-height: 130px;
+  resize: vertical;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(9, 18, 32, 0.9);
+  color: #eef6ff;
+  padding: 18px;
+  font-size: 1rem;
+  outline: none;
+}
+
+button {
+  width: fit-content;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #5d8cff, #28ddff);
+  color: #08101d;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 120ms ease, filter 120ms ease;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+button:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.error-message {
+  margin-top: 12px;
+  color: #ff7e7e;
+}
